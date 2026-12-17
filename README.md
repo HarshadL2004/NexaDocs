@@ -134,17 +134,5 @@ rag-document-chat/
 └── docker-compose.yml
 ```
 
-## Deployment
-
-The project can be deployed with Railway (backend) and Vercel (frontend):
-
-```bash
-# Backend
-railway login
-railway up
-
-# Frontend
-vercel --prod
-```
 
 
