@@ -147,6 +147,4 @@ railway up
 vercel --prod
 ```
 
-## License
 
-This project is available under the [MIT License](LICENSE).
