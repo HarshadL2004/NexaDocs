@@ -12,7 +12,6 @@ NexaDocs is a document Q&A app powered by Retrieval-Augmented Generation (RAG). 
   <img src="https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/UI-React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/RAG-LangChain-1C3C3C?style=flat-square" alt="LangChain" />
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
 </p>
 
 ## What you can do
